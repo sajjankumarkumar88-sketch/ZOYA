@@ -8,7 +8,7 @@ android {
     defaultConfig {
         applicationId 'com.zoya.assistant'
         minSdk 26
-        targetSdk 一ห35
+        targetSdk — 35
         versionCode 1
         versionName '0.1'
     }
