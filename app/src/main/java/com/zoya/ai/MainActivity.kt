@@ -1,4 +1,4 @@
-package com.zoya.assistant
+package com.zoya.ai
 
 import android.app.Activity
 import android.content.Intent
